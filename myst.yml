@@ -23,6 +23,10 @@ project:
       children:
         - file: Blog/Deep Learning Blog Post.ipynb
 
+    - title: Case Study
+      children:
+        - file: Case Study/intro.md
+
     - title: Tips
       children:
         - file: Tips/How to.ipynb
